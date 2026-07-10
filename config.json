@@ -55,21 +55,21 @@
           "viewId": "360",
           "timeId": "morning",
           "enabled": true,
-          "image": "6f/morning/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/6f/morning/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "evening",
           "enabled": true,
-          "image": "6f/evening/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/6f/evening/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "night",
           "enabled": true,
-          "image": "6f/night/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/6f/night/360.jpg",
           "hotspots": []
         }
       ]
@@ -84,21 +84,21 @@
           "viewId": "360",
           "timeId": "morning",
           "enabled": true,
-          "image": "11f/morning/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/11f/morning/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "evening",
           "enabled": true,
-          "image": "11f/evening/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/11f/evening/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "night",
           "enabled": true,
-          "image": "11f/night/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/11f/night/360.jpg",
           "hotspots": []
         }
       ]
@@ -113,21 +113,21 @@
           "viewId": "360",
           "timeId": "morning",
           "enabled": true,
-          "image": "16f/morning/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/16f/morning/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "evening",
           "enabled": true,
-          "image": "16f/evening/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/16f/evening/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "night",
           "enabled": true,
-          "image": "16f/night/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/16f/night/360.jpg",
           "hotspots": []
         }
       ]
@@ -142,21 +142,21 @@
           "viewId": "360",
           "timeId": "morning",
           "enabled": true,
-          "image": "21f/morning/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/21f/morning/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "evening",
           "enabled": true,
-          "image": "21f/evening/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/21f/evening/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "night",
           "enabled": true,
-          "image": "21f/night/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/21f/night/360.jpg",
           "hotspots": []
         }
       ]
@@ -171,21 +171,21 @@
           "viewId": "360",
           "timeId": "morning",
           "enabled": true,
-          "image": "25f/morning/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/25f/morning/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "evening",
           "enabled": true,
-          "image": "25f/evening/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/25f/evening/360.jpg",
           "hotspots": []
         },
         {
           "viewId": "360",
           "timeId": "night",
           "enabled": true,
-          "image": "25f/night/360.jpg",
+          "image": "https://onemarinablr.shethdevelopers.com/25f/night/360.jpg",
           "hotspots": []
         }
       ]
