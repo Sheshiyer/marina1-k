@@ -1,0 +1,16 @@
+{
+  "project": "Bangalore Marina One panorama viewer",
+  "bucket": "marinaonebangalore",
+  "cloudflareAccount": "AshwinSheth",
+  "assetDomain": "https://360viewmarina-bangalore.shethdevelopers.com",
+  "expectedCount": 15,
+  "presentCount": 15,
+  "missingCount": 0,
+  "missing": [],
+  "extrasCount": 0,
+  "extras": [],
+  "notes": [
+    "The previous Bangalore asset hostname is not used by the app config.",
+    "No public development URL or personal Cloudflare account fallback is used by the app config."
+  ]
+}
